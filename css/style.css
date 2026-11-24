@@ -102,7 +102,7 @@ padding:01.25rem;
 
 
 .main-nav a:hover {
-  color: #2563eb; /* Color principal de TECHIY */
+  color: #C99598; /* Color principal de TECHIY */
 }
 
 
@@ -114,7 +114,7 @@ padding:01.25rem;
   padding: 0.65rem 1.25rem;
   border: none;
   border-radius: 9999px;
-  background-color: #2563eb; /* Ajusta al color de tu marca */
+  background-color: #C99598; /* Ajusta al color de tu marca */
   color: #ffffff;
   font-weight: 600;
   cursor: pointer;
@@ -156,6 +156,20 @@ padding:01.25rem;
 }
 
 /*CONFIGURACIÓN DEL HERO*/ 
+
+
+.btn-coffee{
+  background-color:#F4EBDD;
+  color:#B98279;
+  display: inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap: 0.8rem;
+  border:none;
+  border-radius: 88px;
+  padding: 14px 24px;
+
+}
 
 .hero-section {
   display: grid;
@@ -238,7 +252,7 @@ padding:01.25rem;
   font-weight: 600;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: var(--sage-dark);
+  color: var(--coral);
 }
 
 <!--SECCIÓN NOSOTROS-->
@@ -425,4 +439,61 @@ padding:01.25rem;
   text-align: center;
   font-size: 0.75rem;
   opacity: 0.7;
+}
+
+/*Diferenciadores*/
+
+.perks-section {
+  background-color: var(--muted); 
+  padding-block: 5rem;
+}
+
+
+.perks-grid {
+  display: grid;
+  gap: 2rem;
+}
+
+
+@media (min-width: 640px) {
+  .perks-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+
+@media (min-width: 1024px) {
+  .perks-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+
+.perk-item {
+  text-align: center;
+}
+
+
+.perk-icon {
+  margin-inline: auto;
+  display: grid;
+  place-items: center;
+  width: 3.5rem;
+  height: 3.5rem;
+  border-radius: 9999px;
+  background-color: var(--coral-dark);
+  color: var(--line);
+}
+
+
+.perk-item h3 {
+  margin-top: 1.25rem;
+  font-size: 1.125rem;
+}
+
+
+.perk-item p {
+  margin-top: 0.5rem;
+  font-size: 0.875rem;
+  color: var(--line);
 }
